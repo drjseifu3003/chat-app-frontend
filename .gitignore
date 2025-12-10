@@ -1,0 +1,50 @@
+# Dependencies
+/node_modules
+
+# Build output
+/.next
+/out
+/coverage
+
+# Production
+/build
+
+# Next.js cache
+/.next/cache
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+/.turbo
+/jest-cache
+/jest-coverage
+
+# Local env files (if any)
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Optional: ignore lockfile if using another package manager
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
